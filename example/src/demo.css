@@ -1,0 +1,47 @@
+.handoff {
+  --muted:#667080;
+  max-width: 730px;
+  padding: clamp(20px,4cqw,36px);
+  margin: 0 auto;
+  color:#192231;
+  font-size:14px;
+  line-height:1.55;
+}
+.handoff .handoff-top, .handoff .item, .handoff .actions, .handoff .meter > div {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.handoff .handoff-top { font-size:12px; color:var(--muted); margin-bottom:20px }
+.handoff .handoff-top span:first-child,.handoff .ready {display:flex;gap:7px;align-items:center;color:#263448;font-weight:550}
+.handoff h1 {font-size:25px; font-weight:650; letter-spacing:-.5px; margin-bottom:4px}
+.handoff p,.handoff .meter span {color:var(--muted);font-size:13px}
+.handoff strong,.handoff label {font-weight:600}
+.handoff .sheet {background:white;border:1px solid #e0e4eb;border-radius:14px;margin:22px 0}
+.handoff .meter,.handoff .item {padding:17px 20px}
+.handoff .meter .track {gap:5px;margin-top:12px}
+.handoff .track i {border-radius:4px;height:5px;flex:1;background:#e7ebf1}
+.handoff i[data-value="通过"] {background:#219268}
+.handoff i[data-value="待讨论"] {background:#e3a42a}
+.handoff .item {border-top:1px solid #ebedf0}
+.handoff .item p {font-size:12px;margin-top:3px}
+.handoff .choices {display:flex;gap:6px}
+.handoff .choices button {box-shadow:none;font-size:12px;gap:5px;color:#536175}
+.handoff .choices svg {width:14px;height:14px}
+.handoff .item span {border:1px solid transparent;background:#f3f4f6;border-radius:6px;padding:4px 10px;font-size:12px;white-space:nowrap}
+.handoff :is(span,button[aria-pressed=true])[data-value="通过"] {border-color:#a2d8c3;background:#effaf4;color:#126641}
+.handoff :is(span,button[aria-pressed=true])[data-value="待讨论"] {border-color:#f1d599;background:#fffaee;color:#875606}
+.handoff .remarks {position:relative}
+.handoff .remarks p {white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px}
+.handoff .remarks textarea {margin-top:8px;background:white;min-height:86px;padding:11px 13px 24px;border-radius:10px;resize:vertical;font-size:13px}
+.handoff .remarks small {position:absolute;bottom:6px;right:16px;color:var(--muted);background:white}
+.handoff .actions {margin-top:22px;flex-wrap:wrap}
+.handoff .warn,.handoff .ready {margin-top:14px;color:#a73125}
+.handoff .ready {color:#176040}
+@container canvas (max-width:550px) {
+  .handoff .item:has(.choices) {align-items:stretch;flex-direction:column;gap:10px}
+  .handoff .choices button {flex:1;height:36px}
+  .handoff .meter,.handoff .item {padding:14px 16px}
+  .handoff .handoff-top {margin-bottom:12px}
+  .handoff .sheet {margin:16px 0}
+  .handoff .actions {gap:6px}
+  .handoff .actions [data-slot=button] {padding-inline:10px;gap:5px}
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mobile-tap",
+    "page": "check",
+    "title": "小屏操作",
+    "text": "手机上两种结论并排放置时，是否需要加大按钮高度，减少误触？请切换手机画布试一下。",
+    "anchor": "check-mobile",
+    "selector": "[data-prototype=\"check-mobile\"]",
+    "x": 0.49,
+    "y": 0.17
+  },
+  {
+    "id": "links",
+    "page": "brief",
+    "title": "交接链接",
+    "text": "导出后请在新标签页点开一项，确认可以直接定位到具体控件。",
+    "selector": "[data-prototype=\"brief-list\"]",
+    "anchor": "brief-list",
+    "x": 0.88,
+    "y": 0.18
+  },
+  {
+    "id": "prior",
+    "page": "check",
+    "title": "说明校验",
+    "text": "待讨论时不能只有空格。",
+    "selector": "[data-prototype=\"check-note\"]",
+    "x": 0.2,
+    "y": 0.1,
+    "archivedAt": "2026-12-23T08:00:00Z",
+    "anchor": "check-note",
+    "section": "补充说明",
+    "resolution": "已在提交前去掉首尾空白，并补充验收场景。"
+  }
+]

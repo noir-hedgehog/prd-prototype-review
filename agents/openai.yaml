@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD 与原型评审"
+  short_description: "搭建三栏评审工作区，关联需求文档与交互原型，管理标注并导出只读站点"
+  default_prompt: "用 $prd-prototype-review 创建可编辑的三栏评审工作区，关联 PRD 与原型，并验证静态只读版。"
